@@ -15,7 +15,7 @@ Dashboard Allievi Interprovinciali U16, girone F Ferrara. Dati da tuttocampo, sy
 | public_url | https://calcio.example.com | URL pubblico usato per link e notifiche push |
 | sync_interval_min | 5 | Intervallo del planner sync |
 | log_level | info | debug, info, warning, error |
-| import_source_url / import_source_key | progetto Lovable Cloud | Import una tantum dei dati pubblici al primo avvio (sola lettura). Dopo l'import non vengono piu usati. |
+| import_source_url / import_source_key | sorgente precedente | Import una tantum dei dati pubblici al primo avvio (sola lettura). Dopo l'import non vengono piu usati. |
 
 ## Accesso esterno
 Route nel tunnel Cloudflare: `calcio.example.com` -> `http://<hostname app>:8080`.

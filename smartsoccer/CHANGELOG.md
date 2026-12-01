@@ -7,7 +7,7 @@
 - Classifica: corretto errore di righe duplicate (pagina con piu tabelle).
 
 ## 0.1.0
-- Prima versione: migrazione da Lovable.
+- Prima versione.
 
 ## 0.1.2
 - Sincronizzazione completa una tantum al primo avvio.
