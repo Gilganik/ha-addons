@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.4
+- Pulizia interna: rinominato lo script di import iniziale. Nessun cambiamento funzionale.
+
 ## 0.1.3
 - Classifica: corretto errore di righe duplicate (pagina con piu tabelle).
 

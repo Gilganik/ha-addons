@@ -1,5 +1,5 @@
 name: Smart Soccer AI
-version: "0.1.3"
+version: "0.1.4"
 slug: smartsoccer
 description: Dashboard Allievi U16 girone F Ferrara con sync automatico da tuttocampo
 url: https://github.com/Gilganik/ha-addons/tree/main/smartsoccer
